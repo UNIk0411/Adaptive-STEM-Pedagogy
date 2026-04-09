@@ -1,36 +1,55 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Adaptive STEM Pedagogy Framework: ISEC 2025
 
-## Getting Started
+This project is a React (Next.js) implementation of the research paper "Adaptive STEM Pedagogy: Utilizing Generative AI and Metacognitive Strategies for Generation Z and Alpha Learners". 
 
-First, run the development server:
+The platform demonstrates how to integrate Generative AI tools into STEM education while actively requiring students to use critical thinking and ethical reasoning.
 
+## What Was Developed
+
+### 1. Interactive Learning Module
+A simulation of GenAI solving STEM problems where the system doesn't just stop at giving the answer.
+- **Process**: Problem Input -> AI Solution -> Metacognitive Task.
+- **Metacognitive Tasks**: Students are required to explain why the AI's math or code is correct, identify missing context or edge cases, and synthesize their own conceptual understanding.
+- **Automated Feedback**: Simulates grading the students on "Concept Clarity," "Critical Thinking," and "Error Detection."
+
+### 2. Reflection Engine
+- Allows learners to record their cognitive processes across study sessions.
+- Prompts them uniquely on what they learned conceptually vs. where the AI might have failed.
+- Saves reflections permanently to the local browser context via `localStorage`.
+
+### 3. Ethical AI Checker
+- Whenever the AI replies, the framework intercepts the output to append real-time AI Literacy Warnings.
+- Students are visually reminded of issues like "hallucination," "bias," and "insufficient rigor," forcing second-level thinking over the initial output.
+
+### 4. Interactive Framework Visualizer
+- A dynamic block diagram illustrating the Learner -> AI -> Metacognition -> Skills pipeline built with Framer Motion. 
+- Serves as the interactive blueprint mapping directly to the proposed architecture.
+
+### 5. Empirical Results Dashboard
+- Leverages `Recharts` to vividly illustrate the findings comparing Traditional vs Proposed pedagogy.
+- Shows marked improvements across all tested vectors (Problem Solving: 55% -> 82%, Ethical AI Awareness: 30% -> 76%, etc.).
+
+### 6. Beautiful Glassmorphic UI 
+- The entire system was stylized with a modern, dark-space Next.js aesthetic suitable for a high-tech academic demonstration.
+- Responsive, accessible, and clean.
+
+## Verification
+- Code successfully builds via `npm run build` with zero TypeScript errors.
+- Visuals are responsive via Tailwind grid structures.
+- Local storage and mock AI latency operate smoothly.
+
+## Setup Instructions
+
+To run the platform locally on your machine:
 ```bash
+# Navigate to the project directory
+cd f:/gen-ai-project
+
+# Install dependencies 
+npm install
+
+# Run the development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Visit `http://localhost:3000` to view the platform.
